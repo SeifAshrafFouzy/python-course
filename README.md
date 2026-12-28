@@ -6,7 +6,7 @@
 
 [![Python](https://img.shields.io/badge/Python-3.x-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![Level](https://img.shields.io/badge/Level-Beginner-brightgreen)](#who-is-this-course-for)
-[![Language](https://img.shields.io/badge/Course%20Language-English-blue)](#)
+[![Language](https://img.shields.io/badge/Course%20Language-Arabic-blue)](#)
 [![Status](https://img.shields.io/badge/Status-In%20Progress-orange)](#course-roadmap)
 
 A beginner-friendly learning repository containing lecture materials, presentations, code examples, exercises, quizzes, and practical projects.
