@@ -76,12 +76,12 @@ There are 28 lectures in the course. Use the lecture folders below to access eac
 | [Lecture 02](Lectures/Lecture-02/) | Introduction to Python |
 | [Lecture 03](Lectures/Lecture-03/) | Python Environment and First Program |
 | [Lecture 04](Lectures/Lecture-04/) | Python Syntax and Basic Concepts |
-| [Lecture 05](Lectures/Lecture-05/) | Variables and Data Types |
-| [Lecture 06](Lectures/Lecture-06/) | Operators and Expressions |
+| [Lecture 05](Lectures/Lecture-05/) | Variables in Python |
+| [Lecture 06](Lectures/Lecture-06/) | Data Types in Python |
 | [Lecture 07](Lectures/Lecture-07/) | Input and Output |
-| [Lecture 08](Lectures/Lecture-08/) | Conditional Statements |
-| [Lecture 09](Lectures/Lecture-09/) | Loops |
-| [Lecture 10](Lectures/Lecture-10/) | Strings |
+| [Lecture 08](Lectures/Lecture-08/) | Operators in Python |
+| [Lecture 09](Lectures/Lecture-09/) | Type Casting & Comments in Python |
+| [Lecture 10](Lectures/Lecture-10/) | Conditional Statements |
 | [Lecture 11](Lectures/Lecture-11/) | Lists |
 | [Lecture 12](Lectures/Lecture-12/) | Tuples |
 | [Lecture 13](Lectures/Lecture-13/) | Sets |
